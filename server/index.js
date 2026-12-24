@@ -13,15 +13,17 @@ const PORT = Number(process.env.PORT) || 3000;
 const app = express();
 app.disable("x-powered-by");
 
-const allowedOrigins = [
-  "https://nasrinmgh.github.io",
-  "https://nasrinmgh-github-ioksx730j-elentwicklung18.vercel.app",
-];
+const allowedOrigins = ["https://nasrinmgh.github.io"];
 
 app.use((req, res, next) => {
   const origin = req.headers.origin;
 
-  if (allowedOrigins.includes(origin)) {
+  const isVercelPreview =
+    origin &&
+    /^https:\/\/nasrinmgh-github-[a-z0-9]+-elentwicklung18\.vercel\.app$/.test(
+      origin,
+    );
+  if (allowedOrigins.includes(origin) || isVercelPreview) {
     res.setHeader("Access-Control-Allow-Origin", origin);
   }
 
