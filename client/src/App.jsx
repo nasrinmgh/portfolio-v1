@@ -17,8 +17,10 @@ import Footer from "./components/Footer.jsx";
 import ProjectModal from "./components/ProjectModal.jsx";
 
 const THEME_KEY = "portfolio-theme";
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "";
-
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || "").replace(
+  /\/+$/,
+  "",
+);
 /* WebGL companion — kept in its own chunk so Three.js never blocks first paint */
 const RobotCompanion = lazy(
   () => import("./components/robot/RobotCompanion.jsx"),

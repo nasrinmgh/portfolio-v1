@@ -12,14 +12,17 @@ const PORT = Number(process.env.PORT) || 3000;
 
 const app = express();
 app.disable("x-powered-by");
-app.use((req, res, next) => {
-  const origin = req.headers.origin;
 
-  if (origin === "https://nasrinmgh.github.io") {
-    res.setHeader("Access-Control-Allow-Origin", origin);
+app.use((req, res, next) => {
+  res.header("Access-Control-Allow-Origin", "https://nasrinmgh.github.io");
+
+  res.header("Vary", "Origin");
+  res.header("Access-Control-Allow-Methods", "GET, OPTIONS");
+
+  if (req.method === "OPTIONS") {
+    return res.sendStatus(204);
   }
 
-  res.setHeader("Vary", "Origin");
   next();
 });
 
