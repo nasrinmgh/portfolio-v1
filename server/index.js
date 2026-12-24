@@ -13,7 +13,7 @@ const PORT = Number(process.env.PORT) || 3000;
 const app = express();
 app.disable("x-powered-by");
 
-const allowedOrigins = ["https://nasrinmgh.github.io"];
+const allowedOrigins = ["https://github.com/nasrinmgh/portfolio-v1.git"];
 
 app.use((req, res, next) => {
   const origin = req.headers.origin;
