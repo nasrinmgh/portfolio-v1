@@ -1,0 +1,84 @@
+{
+  "name": "Elena Mohagheghi",
+  "initials": "EM",
+  "role": "Web Developer · Frontend to Full-stack",
+  "availability": "Open to internships & junior roles",
+  "heroTitle": "Aspiring Full-Stack",
+  "heroAccent": "Developer",
+  "tagline": "From pixels to logic, from ideas to solutions.",
+  "heroIntro": "I'm interested in understanding how things work, not just how they look — exploring the logic behind applications and building solutions that connect interfaces, data, and functionality.",
+  "toolkit": [
+    "React",
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "Tailwind CSS",
+    "Vite",
+    "Node.js",
+    "Express.js",
+    "REST APIs",
+    "PostgreSQL",
+    "MongoDB",
+    "Firebase Auth",
+    "JWT",
+    "GSAP",
+    "PWA / Workbox"
+  ],
+  "about": {
+    "lead": "I'm interested in understanding how things work, not just how they look.",
+    "body": "I enjoy exploring the logic behind applications and building solutions that connect interfaces, data, and functionality.",
+    "groups": [
+      {
+        "label": "Frontend",
+        "items": [
+          "React",
+          "JavaScript (ES6+)",
+          "HTML5",
+          "CSS3",
+          "Tailwind CSS",
+          "Vite",
+          "GSAP"
+        ]
+      },
+      {
+        "label": "Backend",
+        "items": [
+          "Node.js",
+          "Express.js",
+          "REST APIs",
+          "JWT & bcrypt",
+          "Firebase Auth",
+          "Serverless Functions"
+        ]
+      },
+      {
+        "label": "Databases & tools",
+        "items": [
+          "PostgreSQL",
+          "MongoDB",
+          "localStorage",
+          "PWA / Workbox",
+          "Git & GitHub"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Let's build something together.",
+    "text": "Have a role, a project, or just an idea you want to talk through? Email me or send a message on LinkedIn.",
+    "email": "nasrinmohaghegh98@gmail.com",
+    "location": ""
+  },
+  "socials": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/nasrinmgh",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/nasrin-mohagheghi/",
+      "icon": "linkedin"
+    }
+  ]
+}
