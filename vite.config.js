@@ -1,11 +1,12 @@
-import { defineConfig } from 'vite';
-import react from '@vitejs/plugin-react';
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
 
 export default defineConfig({
-  root: 'client',
+  root: "client",
+  base: "/",
   plugins: [react()],
   build: {
-    outDir: '../dist',
+    outDir: "../dist",
     emptyOutDir: true,
     // Three.js is isolated in the lazily-loaded RobotCompanion chunk, so its
     // size does not affect first paint; raise the warning limit accordingly.
@@ -14,7 +15,7 @@ export default defineConfig({
   server: {
     port: 5173,
     proxy: {
-      '/api': 'http://localhost:3000',
+      "/api": "http://localhost:3000",
     },
   },
 });
