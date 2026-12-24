@@ -15,7 +15,7 @@ app.disable("x-powered-by");
 app.use((req, res, next) => {
   const origin = req.headers.origin;
 
-  if (origin === "https://nasrinmg.github.io") {
+  if (origin === "https://nasrinmgh.github.io") {
     res.setHeader("Access-Control-Allow-Origin", origin);
   }
 
