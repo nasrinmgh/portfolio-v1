@@ -15,7 +15,7 @@ app.disable("x-powered-by");
 
 const allowedOrigins = [
   "https://nasrinmgh.github.io",
-  "https://nasrinmgh-github-io.vercel.app",
+  "https://nasrinmgh-github-ioksx730j-elentwicklung18.vercel.app",
 ];
 
 app.use((req, res, next) => {
@@ -34,7 +34,6 @@ app.use((req, res, next) => {
 
   next();
 });
-
 /* ---------- Helpers ---------- */
 
 async function readJson(file) {
